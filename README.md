@@ -30,9 +30,8 @@ This workbook consolidates operational data from **3 bike retail stores**, **9 b
 
 > *Add a screenshot of the `DASHBOARD` sheet to your repository (e.g., `assets/dashboard.png`) and update the path below:*
 
-```markdown
 ![Bike Sales Analysis Dashboard](screenshot/dashboard.png)
-```
+
 
 ---
 
